@@ -14,7 +14,7 @@
 ## Vinculo da aplicação criada no HEROKU com o repositório do GitHub:
 ![](https://raw.githubusercontent.com/tasima-uniritter/app-mageis/master/src/main/resources/img/Imagem5.png)
 
-## Criação do Pepeline:
+## Criação do Pipeline:
 ![](https://raw.githubusercontent.com/tasima-uniritter/app-mageis/master/src/main/resources/img/Imagem6.png)
 
 ## Ativação do Deploy automático:
