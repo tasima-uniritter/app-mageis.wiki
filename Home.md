@@ -14,7 +14,7 @@
 ## Vinculo da aplicação criada no HEROKU com o repositório do GitHub:
 ![](https://raw.githubusercontent.com/tasima-uniritter/app-mageis/master/src/main/resources/img/Imagem5.png)
 
-## Criação de um Pepeline:
+## Criação de uma Pepeline:
 ![](https://raw.githubusercontent.com/tasima-uniritter/app-mageis/master/src/main/resources/img/Imagem6.png)
 
 ## Ativação do Deploy automático:
@@ -26,7 +26,7 @@
 ## Aplicação rodando:
 ![](https://raw.githubusercontent.com/tasima-uniritter/app-mageis/master/src/main/resources/img/Imagem10.png)
 
-## Testes Unitários com JUnit no Eclipse:
+## Testes unitários com JUnit no Eclipse:
 ![](https://raw.githubusercontent.com/tasima-uniritter/app-mageis/master/src/main/resources/img/Imagem13.png)
 
 ## Execução dos testes unitários:
