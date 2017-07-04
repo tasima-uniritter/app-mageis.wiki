@@ -5,41 +5,41 @@
 ## Criação do repositório no GitHub e inicialização do GIT:
 ![](https://raw.githubusercontent.com/tasima-uniritter/app-mageis/master/src/main/resources/img/Imagem1.png)
 
-## Adição, commit e push no repositório do GitHub
+## Adição, commit e push no repositório do GitHub:
 ![](https://raw.githubusercontent.com/tasima-uniritter/app-mageis/master/src/main/resources/img/Imagem2.png)
 
-## Login no HEROKU e criação de novo aplicação
+## Login no HEROKU e criação de novo aplicação:
 ![](https://raw.githubusercontent.com/tasima-uniritter/app-mageis/master/src/main/resources/img/Imagem4.png)
 
-## Vinculo da aplicação criada no HEROKU com o repositório do GitHub
+## Vinculo da aplicação criada no HEROKU com o repositório do GitHub:
 ![](https://raw.githubusercontent.com/tasima-uniritter/app-mageis/master/src/main/resources/img/Imagem5.png)
 
-## Criação de um Pepeline
+## Criação de um Pepeline:
 ![](https://raw.githubusercontent.com/tasima-uniritter/app-mageis/master/src/main/resources/img/Imagem6.png)
 
-## Ativação do Deploy automático
+## Ativação do Deploy automático:
 ![](https://raw.githubusercontent.com/tasima-uniritter/app-mageis/master/src/main/resources/img/Imagem8.png)
 
-## Primeiro Deploy via Heroku
+## Primeiro Deploy via Heroku:
 ![](https://raw.githubusercontent.com/tasima-uniritter/app-mageis/master/src/main/resources/img/Imagem9.png)
 
-## Aplicação rodando
+## Aplicação rodando:
 ![](https://raw.githubusercontent.com/tasima-uniritter/app-mageis/master/src/main/resources/img/Imagem10.png)
 
-## Testes Unitários com JUnit no Eclipse
+## Testes Unitários com JUnit no Eclipse:
 ![](https://raw.githubusercontent.com/tasima-uniritter/app-mageis/master/src/main/resources/img/Imagem13.png)
 
-## Execução dos testes unitários
+## Execução dos testes unitários:
 ![](https://raw.githubusercontent.com/tasima-uniritter/app-mageis/master/src/main/resources/img/Imagem14.png)
 
-## Mudança do arquivo _index.html_ para testar deploy automático pelo Heroku
+## Mudança do arquivo _index.html_ para testar deploy automático pelo Heroku:
 ![](https://raw.githubusercontent.com/tasima-uniritter/app-mageis/master/src/main/resources/img/Imagem15.png)
 
-## Commit no GitHub da alteração feita no arquivo _index.html_ incluindo para palavra **Automático**
+## Commit no GitHub da alteração feita no arquivo _index.html_ incluindo para palavra **Automático**:
 ![](https://raw.githubusercontent.com/tasima-uniritter/app-mageis/master/src/main/resources/img/Imagem16.png)
 
-## Na página do Heroku pode ser visto que a aplicação recebeu um novo deploy
+## Na página do Heroku pode ser visto que a aplicação recebeu um novo deploy:
 ![](https://raw.githubusercontent.com/tasima-uniritter/app-mageis/master/src/main/resources/img/Imagem17.png)
 
-## Acessando a aplicação pode ser visto que a palavra **Automático** apareceu
+## Acessando a aplicação pode ser visto que a palavra **Automático** apareceu:
 ![](https://raw.githubusercontent.com/tasima-uniritter/app-mageis/master/src/main/resources/img/Imagem19.png)
